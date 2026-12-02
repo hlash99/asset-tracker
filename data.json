@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01T17:28:07Z",
+  "updated": "2026-12-02T11:47:24Z",
   "generated_by": "publish_trackers.py",
   "summary": {
-    "portfolio_value": 12555188,
+    "portfolio_value": 12551136,
     "n_assets": 36,
     "n_cars": 34,
     "n_watches": 2
@@ -4488,7 +4488,7 @@
         "median": 536000,
         "n": 1,
         "days": 365,
-        "updated": "2026-12-01",
+        "updated": "2026-12-02",
         "src": "bat",
         "latest": {
           "url": "https://bringatrailer.com/listing/2025-ferrari-12-cilindri/",
@@ -5400,6 +5400,12 @@
         },
         {
           "date": "2026-12-01",
+          "price": 536000,
+          "n": 1,
+          "days": 365
+        },
+        {
+          "date": "2026-12-02",
           "price": 536000,
           "n": 1,
           "days": 365
@@ -6582,20 +6588,20 @@
       "source": "AutoTrader + AutoTempest",
       "note": "Nationwide asking median for the 992.1 GT3 Touring.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2026-01-04",
-      "latest": 266842,
+      "latest": 270129,
       "first": 298400,
-      "n_listings": 28,
-      "range_lo": 243345,
-      "range_hi": 300757,
+      "n_listings": 44,
+      "range_lo": 245302,
+      "range_hi": 322718,
       "change": {
-        "d7": 1.2,
-        "d30": 0.2,
-        "d90": -1.8,
-        "all": -7.9
+        "d7": -0.6,
+        "d30": -1.6,
+        "d90": -3.5,
+        "all": -9.5
       },
-      "points": 245,
+      "points": 246,
       "series": [
         {
           "date": "2026-01-04",
@@ -8408,6 +8414,14 @@
           "lo": 243345,
           "hi": 300757,
           "src": "ci"
+        },
+        {
+          "date": "2026-12-02",
+          "price": 270129,
+          "n": 44,
+          "lo": 245302,
+          "hi": 322718,
+          "src": "ci"
         }
       ],
       "ci": {
@@ -8432,7 +8446,7 @@
         "median": 263000,
         "n": 5,
         "days": 90,
-        "updated": "2026-12-01",
+        "updated": "2026-12-02",
         "src": "bat",
         "latest": {
           "url": "https://bringatrailer.com/listing/2022-porsche-911-gt3-touring-172/",
@@ -9347,9 +9361,15 @@
           "price": 263000,
           "n": 5,
           "days": 90
+        },
+        {
+          "date": "2026-12-02",
+          "price": 263000,
+          "n": 5,
+          "days": 90
         }
       ],
-      "value": 265990,
+      "value": 264782,
       "value_note": "75% sold (90d) + 25% asking (7-reading median)",
       "comps": [
         {
@@ -9663,9 +9683,13 @@
         {
           "date": "2026-11-30",
           "value": 265990
+        },
+        {
+          "date": "2026-12-02",
+          "value": 264782
         }
       ],
-      "ask_smooth": 274961,
+      "ask_smooth": 270129,
       "ask_smooth_n": 7,
       "smooth": {
         "k": 7,
@@ -9682,7 +9706,7 @@
       "source": "Recent BaT sales; earlier years Cars.com asking (via car-value-tracker)",
       "note": "Last naturally-aspirated V8 Ferrari (2010-2015).",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2020-12-31",
       "latest": 258700,
       "first": 175000,
@@ -9740,7 +9764,7 @@
           "hi": 290000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 258700,
           "n": null,
           "lo": 258700,
@@ -9792,7 +9816,7 @@
       "source": "Recent BaT sales; earlier years Cars.com asking (via car-value-tracker)",
       "note": "789 hp NA V12 coupe (2018-2024).",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2020-12-31",
       "latest": 498500,
       "first": 320000,
@@ -9800,7 +9824,7 @@
       "range_lo": 320000,
       "range_hi": 498500,
       "change": {
-        "d7": -9.4,
+        "d7": -5.0,
         "d30": 4.3,
         "d90": null,
         "all": 55.8
@@ -9850,7 +9874,7 @@
           "hi": 410000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 498500,
           "n": null,
           "lo": 498500,
@@ -9910,7 +9934,7 @@
       "source": "Recent BaT sales; earlier years Cars.com asking (via car-value-tracker)",
       "note": "Open-top NA V12, limited run (2020-2024).",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2020-12-31",
       "latest": 784300,
       "first": 460000,
@@ -9968,7 +9992,7 @@
           "hi": 730000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 784300,
           "n": null,
           "lo": 784300,
@@ -10015,20 +10039,20 @@
       "source": "CarGurus",
       "note": "5.9L NA V12 with the dogleg 7-speed manual \u2014 coupe only, MY2017 (a handful of '18s). ~100 US manual coupes.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2026-07-04",
-      "latest": 192554,
+      "latest": 190220,
       "first": 339995,
       "n_listings": 2,
-      "range_lo": 192554,
-      "range_hi": 192554,
+      "range_lo": 190220,
+      "range_hi": 190220,
       "change": {
         "d7": 0.3,
         "d30": -3.9,
-        "d90": -10.9,
+        "d90": -21.1,
         "all": -43.7
       },
-      "points": 112,
+      "points": 113,
       "series": [
         {
           "date": "2026-07-04",
@@ -10925,6 +10949,14 @@
           "lo": 192554,
           "hi": 192554,
           "src": "ci"
+        },
+        {
+          "date": "2026-12-02",
+          "price": 190220,
+          "n": 2,
+          "lo": 190220,
+          "hi": 190220,
+          "src": "ci"
         }
       ],
       "ci": {
@@ -10950,7 +10982,7 @@
         "median": 275777,
         "n": 5,
         "days": 180,
-        "updated": "2026-12-01",
+        "updated": "2026-12-02",
         "src": "bat",
         "latest": {
           "url": "https://bringatrailer.com/listing/2017-aston-martin-v12-vantage-s-43/",
@@ -11865,6 +11897,12 @@
           "price": 275777,
           "n": 5,
           "days": 180
+        },
+        {
+          "date": "2026-12-02",
+          "price": 275777,
+          "n": 5,
+          "days": 180
         }
       ],
       "value": 246218,
@@ -12209,20 +12247,20 @@
       "source": "CarGurus",
       "note": "First-gen 5.9L V12 in the compact Vantage, 6-speed manual only (US MY2011\u20132012). Rarely on dealer lots \u2014 value leans on BaT sales.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2026-07-04",
-      "latest": 129359,
+      "latest": 127799,
       "first": 161007,
-      "n_listings": 11,
-      "range_lo": 83998,
-      "range_hi": 133209,
+      "n_listings": 12,
+      "range_lo": 119810,
+      "range_hi": 131125,
       "change": {
         "d7": 0.7,
-        "d30": -4.9,
+        "d30": -2.9,
         "d90": -1.7,
         "all": -19.7
       },
-      "points": 134,
+      "points": 135,
       "series": [
         {
           "date": "2026-07-04",
@@ -13293,13 +13331,21 @@
           "lo": 83998,
           "hi": 133209,
           "src": "ci"
+        },
+        {
+          "date": "2026-12-02",
+          "price": 127799,
+          "n": 12,
+          "lo": 119810,
+          "hi": 131125,
+          "src": "ci"
         }
       ],
       "sold": {
         "median": 166000,
         "n": 3,
         "days": 180,
-        "updated": "2026-12-01",
+        "updated": "2026-12-02",
         "src": "bat",
         "latest": {
           "url": "https://bringatrailer.com/listing/2012-aston-martin-v12-vantage-11/",
@@ -14214,6 +14260,12 @@
           "price": 166000,
           "n": 3,
           "days": 180
+        },
+        {
+          "date": "2026-12-02",
+          "price": 166000,
+          "n": 3,
+          "days": 180
         }
       ],
       "bat": {
@@ -14562,20 +14614,20 @@
       "source": "CarGurus",
       "note": "Nationwide asking median for the 2015\u20132016 991.1 Carrera GTS (coupe/cab/Targa, C2 + C4).",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2026-07-21",
-      "latest": 140661,
+      "latest": 139988,
       "first": 125445,
       "n_listings": 22,
-      "range_lo": 117438,
-      "range_hi": 142350,
+      "range_lo": 131490,
+      "range_hi": 143467,
       "change": {
-        "d7": 0.2,
-        "d30": -0.0,
-        "d90": -2.1,
-        "all": -0.4
+        "d7": 0.8,
+        "d30": 0.6,
+        "d90": 1.0,
+        "all": 0.2
       },
-      "points": 130,
+      "points": 131,
       "series": [
         {
           "date": "2026-07-21",
@@ -15616,6 +15668,14 @@
           "lo": 117438,
           "hi": 142350,
           "src": "ci"
+        },
+        {
+          "date": "2026-12-02",
+          "price": 139988,
+          "n": 22,
+          "lo": 131490,
+          "hi": 143467,
+          "src": "ci"
         }
       ],
       "ci": {
@@ -15625,7 +15685,7 @@
         "hi": 160,
         "min_n": 3
       },
-      "value": 124966,
+      "value": 125691,
       "value_note": "asking median (7-reading median) (no recent sold data)",
       "make": "Porsche",
       "value_log": [
@@ -15912,9 +15972,13 @@
         {
           "date": "2026-12-01",
           "value": 124966
+        },
+        {
+          "date": "2026-12-02",
+          "value": 125691
         }
       ],
-      "ask_smooth": 124966,
+      "ask_smooth": 125691,
       "ask_smooth_n": 7,
       "smooth": {
         "k": 7,
@@ -15969,7 +16033,7 @@
         "median": 273500,
         "n": 1,
         "days": 365,
-        "updated": "2026-12-01",
+        "updated": "2026-12-02",
         "src": "bat",
         "latest": {
           "url": "https://bringatrailer.com/listing/2019-porsche-911-gt3-touring-52/",
@@ -16782,10 +16846,16 @@
           "price": 273500,
           "n": 1,
           "days": 365
+        },
+        {
+          "date": "2026-12-02",
+          "price": 273500,
+          "n": 1,
+          "days": 365
         }
       ],
       "value": 273500,
-      "value_note": "BaT sold median only \u2014 asking price 133d stale",
+      "value_note": "BaT sold median only \u2014 asking price 134d stale",
       "comps": [
         {
           "date": "2026-10-08",
@@ -16921,20 +16991,20 @@
       "source": "CarGurus",
       "note": "2010\u20132015 R8 5.2 V10, all transmissions (gated 6MT, R-tronic, S-tronic), coupe + Spyder. BaT solds skew to manual/low-mile cars, so the sold median runs above the ask median.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2026-07-21",
-      "latest": 90012,
+      "latest": 86772,
       "first": 90683,
-      "n_listings": 22,
-      "range_lo": 79934,
-      "range_hi": 91126,
+      "n_listings": 24,
+      "range_lo": 79876,
+      "range_hi": 125810,
       "change": {
         "d7": 0.5,
-        "d30": -5.6,
-        "d90": -12.8,
+        "d30": -4.3,
+        "d90": -12.7,
         "all": -2.9
       },
-      "points": 129,
+      "points": 130,
       "series": [
         {
           "date": "2026-07-21",
@@ -17967,6 +18037,14 @@
           "lo": 79934,
           "hi": 91126,
           "src": "ci"
+        },
+        {
+          "date": "2026-12-02",
+          "price": 86772,
+          "n": 24,
+          "lo": 79876,
+          "hi": 125810,
+          "src": "ci"
         }
       ],
       "ci": {
@@ -18006,10 +18084,10 @@
         ]
       },
       "sold": {
-        "median": 137625,
-        "n": 10,
+        "median": 133000,
+        "n": 9,
         "days": 90,
-        "updated": "2026-12-01",
+        "updated": "2026-12-02",
         "src": "bat",
         "latest": {
           "url": "https://bringatrailer.com/listing/2012-audi-r8-126/",
@@ -18822,9 +18900,15 @@
           "price": 137625,
           "n": 10,
           "days": 90
+        },
+        {
+          "date": "2026-12-02",
+          "price": 133000,
+          "n": 9,
+          "days": 90
         }
       ],
-      "value": 125227,
+      "value": 121758,
       "value_note": "75% sold (90d) + 25% asking (7-reading median)",
       "comps": [
         {
@@ -18889,13 +18973,6 @@
           "title": "12k-Mile 2015 Audi R8 LM V10 Coupe",
           "url": "https://bringatrailer.com/listing/2015-audi-r8-54/",
           "tag": "S-tronic"
-        },
-        {
-          "date": "2026-09-22",
-          "price": 145000,
-          "title": "9k-Mile 2011 Audi R8 V10 Spyder 6-Speed",
-          "url": "https://bringatrailer.com/listing/2011-audi-r8-spyder-66/",
-          "tag": "Gated 6MT"
         }
       ],
       "make": "Audi",
@@ -19269,6 +19346,10 @@
         {
           "date": "2026-12-01",
           "value": 125227
+        },
+        {
+          "date": "2026-12-02",
+          "value": 121758
         }
       ],
       "ask_smooth": 88033,
@@ -19288,7 +19369,7 @@
       "source": "Recent BaT sales; earlier years Cars.com asking (via car-value-tracker)",
       "note": "Front-engine NA V12 grand tourer (2013-2017).",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2020-12-31",
       "latest": 417600,
       "first": 210000,
@@ -19346,7 +19427,7 @@
           "hi": 350000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 417600,
           "n": null,
           "lo": 417600,
@@ -19410,7 +19491,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Pre-facelift NA2, 1997-2001, six-speed, coupe and targa.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2017-12-31",
       "latest": 127700,
       "first": 62000,
@@ -19489,7 +19570,7 @@
           "hi": 170000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 127700,
           "n": 18,
           "lo": 129000,
@@ -19565,7 +19646,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Gated six-speed only - the F1 cars are a different market.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2018-12-31",
       "latest": 230300,
       "first": 95500,
@@ -19574,7 +19655,7 @@
       "range_hi": 285000,
       "change": {
         "d7": 0.0,
-        "d30": -19.2,
+        "d30": -11.6,
         "d90": null,
         "all": 141.2
       },
@@ -19637,7 +19718,7 @@
           "hi": 171000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 230300,
           "n": 28,
           "lo": 125000,
@@ -19713,7 +19794,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Type 42 V10 coupe, gated six-speed, 2009-2015. Gated manual coupe only - the broader 'R8 V10 Gen 1' card on this page includes R-tronic/S-tronic and the Spyder, and prices lower as a result.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2019-12-31",
       "latest": 152800,
       "first": 90000,
@@ -19778,7 +19859,7 @@
           "hi": 159000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 152800,
           "n": 9,
           "lo": 134000,
@@ -19834,7 +19915,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "105-series 1750 and 2000 GTV, 1967-1976 - the Bertone coupe.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2015-12-31",
       "latest": 46700,
       "first": 25900,
@@ -19927,7 +20008,7 @@
           "hi": 57000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 46700,
           "n": 26,
           "lo": 28200,
@@ -19971,7 +20052,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Singer-reimagined 964 - a different market to everything else here.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2022-12-31",
       "latest": 1126800,
       "first": 1150000,
@@ -20001,7 +20082,7 @@
           "hi": 1200000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 1126800,
           "n": 9,
           "lo": 1075000,
@@ -20053,7 +20134,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "328 GTB and GTS, 1986-1989 - the last of the carburettor-era shape.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2016-12-31",
       "latest": 125300,
       "first": 81500,
@@ -20061,7 +20142,7 @@
       "range_lo": 52000,
       "range_hi": 145000,
       "change": {
-        "d7": 3.0,
+        "d7": -0.1,
         "d30": -2.1,
         "d90": null,
         "all": 53.7
@@ -20139,7 +20220,7 @@
           "hi": 145000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 125300,
           "n": 48,
           "lo": 112000,
@@ -20211,7 +20292,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "246 GT and GTS, 1969-1974 - the V6 junior Ferrari, badged Dino.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2019-12-31",
       "latest": 446400,
       "first": 363000,
@@ -20276,7 +20357,7 @@
           "hi": 525000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 446400,
           "n": 8,
           "lo": 393000,
@@ -20336,7 +20417,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Final US Evora, 2020-2021 - supercharged V6, manual and auto.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2022-12-31",
       "latest": 89900,
       "first": 88500,
@@ -20380,7 +20461,7 @@
           "hi": 94000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 89900,
           "n": 6,
           "lo": 86500,
@@ -20428,7 +20509,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Supercharged Toyota V6, six-speed - the last analogue Lotus.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2024-12-31",
       "latest": 87100,
       "first": 101000,
@@ -20458,7 +20539,7 @@
           "hi": 91600
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 87100,
           "n": 13,
           "lo": 83000,
@@ -20500,7 +20581,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "1996-2001 front-engined V12 coupe, gated six-speed - every one a manual.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2018-12-31",
       "latest": 233000,
       "first": 130000,
@@ -20508,7 +20589,7 @@
       "range_lo": 94200,
       "range_hi": 270000,
       "change": {
-        "d7": -2.9,
+        "d7": -2.8,
         "d30": 0.4,
         "d90": null,
         "all": 79.2
@@ -20572,7 +20653,7 @@
           "hi": 195000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 233000,
           "n": 32,
           "lo": 177000,
@@ -20648,7 +20729,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Gated six-speed coupe, 1995-1999 - the F1 paddle cars are a different market.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2018-12-31",
       "latest": 228900,
       "first": 67500,
@@ -20713,7 +20794,7 @@
           "hi": 162500
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 228900,
           "n": 5,
           "lo": 213000,
@@ -20761,7 +20842,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Targa-top GTS, gated six-speed, 1995-1999 - the lift-out roof, not the Spider.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2021-12-31",
       "latest": 240300,
       "first": 150800,
@@ -20812,7 +20893,7 @@
           "hi": 165500
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 240300,
           "n": 7,
           "lo": 235400,
@@ -20864,7 +20945,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2004-2006 Le Mans-derived 5.7 V10, six-speed - 1,270 built, and only 14 BaT sales ever, so the pre-2022 years are interpolated.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2022-12-31",
       "latest": 1801800,
       "first": 1682000,
@@ -20887,7 +20968,7 @@
           "hi": 1865000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 1801800,
           "n": 4,
           "lo": 1389000,
@@ -20940,7 +21021,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "Supercharged 5.4 V8, six-speed - the Le Mans homage, 4,038 built.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2018-12-31",
       "latest": 704700,
       "first": 256000,
@@ -21012,7 +21093,7 @@
           "hi": 605100
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 704700,
           "n": 42,
           "lo": 508000,
@@ -21089,7 +21170,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2013-17 GTS and GT - 8.4 V10, six-speed, two-mode dampers; the road trims, not the ACR.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2018-12-31",
       "latest": 182200,
       "first": 101200,
@@ -21154,7 +21235,7 @@
           "hi": 138500
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 182200,
           "n": 12,
           "lo": 143000,
@@ -21227,7 +21308,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2004-06 6.2 V12 roadster with the e-gear single-clutch automated manual - 435 roadsters built across all gearboxes.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2021-12-31",
       "latest": 469400,
       "first": 149200,
@@ -21257,7 +21338,7 @@
           "hi": 239000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 469400,
           "n": 4,
           "lo": 261000,
@@ -21304,7 +21385,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2007-10 6.5 V12 LP640 roadster with e-gear - about 414 built across all gearboxes.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2022-12-31",
       "latest": 487800,
       "first": 341000,
@@ -21334,7 +21415,7 @@
           "hi": 309000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 487800,
           "n": 3,
           "lo": 418000,
@@ -21377,7 +21458,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2002-06 6.2 V12 coupe with the factory gated six-speed - the manual Murcielago that actually trades.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2021-12-31",
       "latest": 495000,
       "first": 372000,
@@ -21428,7 +21509,7 @@
           "hi": 406700
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 495000,
           "n": 6,
           "lo": 420000,
@@ -21471,7 +21552,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2002-06 6.2 V12 coupe with e-gear - the cheapest way into a Murcielago.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2022-12-31",
       "latest": 317700,
       "first": 183000,
@@ -21501,7 +21582,7 @@
           "hi": 200000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 317700,
           "n": 3,
           "lo": 195000,
@@ -21548,7 +21629,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2007-10 6.5 V12 LP640 coupe with e-gear; excludes the Versace, the SV and six-speeds.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2023-12-31",
       "latest": 566600,
       "first": 290500,
@@ -21578,7 +21659,7 @@
           "hi": 390000
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 566600,
           "n": 9,
           "lo": 501000,
@@ -21621,18 +21702,18 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2012-2015 folding-hardtop 458 - 4.5 flat-plane V8 to 9,000 rpm, DCT only.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2020-12-31",
-      "latest": 298200,
+      "latest": 298100,
       "first": 171000,
       "n_listings": 75,
       "range_lo": 160000,
       "range_hi": 400100,
       "change": {
-        "d7": 0.0,
+        "d7": -0.0,
         "d30": 15.8,
         "d90": null,
-        "all": 74.4
+        "all": 74.3
       },
       "points": 6,
       "series": [
@@ -21672,8 +21753,8 @@
           "hi": 276500
         },
         {
-          "date": "2026-12-01",
-          "price": 298200,
+          "date": "2026-12-02",
+          "price": 298100,
           "n": 22,
           "lo": 290000,
           "hi": 400100
@@ -21681,7 +21762,7 @@
       ],
       "series_label": "BaT sold median",
       "n_label": "sold comps",
-      "value": 298200,
+      "value": 298100,
       "value_note": "Median of the latest 22 BaT sales (2025-12-16 to 2026-11-12), 30,000+ mi cars only",
       "cadence": "annual",
       "mirrored_from": "car-value-tracker",
@@ -21723,6 +21804,10 @@
         {
           "date": "2026-11-22",
           "value": 298200
+        },
+        {
+          "date": "2026-12-02",
+          "value": 298100
         }
       ]
     },
@@ -21736,7 +21821,7 @@
       "source": "Bring a Trailer sold comps (via car-value-tracker)",
       "note": "2023-on C8 Z06, flat-plane 5.5 LT6, coupe or convertible - used, 30k+ miles, no Z07 package and no high wing. Launched MY2023 (base MSRP $106,395 coupe), so there is no 2020-22 history.",
       "currency": "USD",
-      "updated": "2026-12-01",
+      "updated": "2026-12-02",
       "start": "2023-12-31",
       "latest": 84600,
       "first": 143900,
@@ -21773,7 +21858,7 @@
           "hi": 100900
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "price": 84600,
           "n": 5,
           "lo": 80400,
@@ -22791,5 +22876,5 @@
       }
     ]
   },
-  "cvt_sync": "Ferrari 458 Italia: 7pts, $258,700 | Ferrari F12 Berlinetta: 7pts, $417,600 | Ferrari 812 Superfast: 7pts, $498,500 | Ferrari 812 GTS: 7pts, $784,300 | Acura NSX (NA2 manual): 10pts, $127,700 | Ferrari 360 (gated manual): 9pts, $230,300 | Audi R8 gen1 V10 (gated): 8pts, $152,800 | Alfa Romeo GTV 1750/2000: 12pts, $46,700 | Porsche Singer 911: 3pts, $1,126,800 | Ferrari 328 GTS/GTB: 11pts, $125,300 | Ferrari Dino 246 GT/GTS: 8pts, $446,400 | Lotus Evora GT (2020-21): 5pts, $89,900 | Lotus Emira V6 (2024-25): 3pts, $87,100 | Ferrari 550 Maranello: 9pts, $233,000 | Ferrari F355 Berlinetta (gated manual): 8pts, $228,900 | Ferrari F355 GTS (gated manual): 6pts, $240,300 | Porsche Carrera GT: 2pts, $1,801,800 | Ford GT (2005-2006): 9pts, $704,700 | Dodge Viper GTS/GT (Gen 5): 8pts, $182,200 | Lamborghini Murcielago Roadster 6.2 (e-gear): 3pts, $469,400 | Lamborghini Murcielago LP640 Roadster (e-gear): 3pts, $487,800 | Lamborghini Murcielago 6.2 Coupe (6-speed): 6pts, $495,000 | Lamborghini Murcielago 6.2 Coupe (e-gear): 3pts, $317,700 | Lamborghini Murcielago LP640 Coupe (e-gear): 3pts, $566,600 | Ferrari 458 Spider: 6pts, $298,200 | Chevrolet Corvette C8 Z06 (no Z07/wing): 4pts, $84,600"
+  "cvt_sync": "Ferrari 458 Italia: 7pts, $258,700 | Ferrari F12 Berlinetta: 7pts, $417,600 | Ferrari 812 Superfast: 7pts, $498,500 | Ferrari 812 GTS: 7pts, $784,300 | Acura NSX (NA2 manual): 10pts, $127,700 | Ferrari 360 (gated manual): 9pts, $230,300 | Audi R8 gen1 V10 (gated): 8pts, $152,800 | Alfa Romeo GTV 1750/2000: 12pts, $46,700 | Porsche Singer 911: 3pts, $1,126,800 | Ferrari 328 GTS/GTB: 11pts, $125,300 | Ferrari Dino 246 GT/GTS: 8pts, $446,400 | Lotus Evora GT (2020-21): 5pts, $89,900 | Lotus Emira V6 (2024-25): 3pts, $87,100 | Ferrari 550 Maranello: 9pts, $233,000 | Ferrari F355 Berlinetta (gated manual): 8pts, $228,900 | Ferrari F355 GTS (gated manual): 6pts, $240,300 | Porsche Carrera GT: 2pts, $1,801,800 | Ford GT (2005-2006): 9pts, $704,700 | Dodge Viper GTS/GT (Gen 5): 8pts, $182,200 | Lamborghini Murcielago Roadster 6.2 (e-gear): 3pts, $469,400 | Lamborghini Murcielago LP640 Roadster (e-gear): 3pts, $487,800 | Lamborghini Murcielago 6.2 Coupe (6-speed): 6pts, $495,000 | Lamborghini Murcielago 6.2 Coupe (e-gear): 3pts, $317,700 | Lamborghini Murcielago LP640 Coupe (e-gear): 3pts, $566,600 | Ferrari 458 Spider: 6pts, $298,100 | Chevrolet Corvette C8 Z06 (no Z07/wing): 4pts, $84,600"
 }
