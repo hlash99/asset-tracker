@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04T19:06:34Z",
+  "updated": "2026-12-04T21:29:20Z",
   "generated_by": "publish_trackers.py",
   "summary": {
-    "portfolio_value": 12548519,
+    "portfolio_value": 12548494,
     "n_assets": 36,
     "n_cars": 34,
     "n_watches": 2
@@ -6654,11 +6654,11 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2026-01-04",
-      "latest": 275568,
+      "latest": 269019,
       "first": 298400,
-      "n_listings": 8,
-      "range_lo": 267499,
-      "range_hi": 288121,
+      "n_listings": 36,
+      "range_lo": 245419,
+      "range_hi": 312730,
       "change": {
         "d7": -0.3,
         "d30": 3.7,
@@ -8497,10 +8497,11 @@
         },
         {
           "date": "2026-12-04",
-          "price": 275568,
-          "n": 8,
-          "lo": 267499,
-          "hi": 288121
+          "price": 269019,
+          "n": 36,
+          "lo": 245419,
+          "hi": 312730,
+          "src": "ci"
         }
       ],
       "ci": {
@@ -10140,11 +10141,11 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2026-07-04",
-      "latest": 224400,
+      "latest": 189960,
       "first": 339995,
-      "n_listings": 8,
-      "range_lo": 190497,
-      "range_hi": 245000,
+      "n_listings": 2,
+      "range_lo": 189960,
+      "range_hi": 189960,
       "change": {
         "d7": -1.0,
         "d30": -4.2,
@@ -11067,10 +11068,10 @@
         },
         {
           "date": "2026-12-04",
-          "price": 224400,
-          "n": 8,
-          "lo": 190497,
-          "hi": 245000,
+          "price": 189960,
+          "n": 2,
+          "lo": 189960,
+          "hi": 189960,
           "src": "ci"
         }
       ],
@@ -12380,16 +12381,16 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2026-07-04",
-      "latest": 129898,
+      "latest": 129067,
       "first": 161007,
-      "n_listings": 26,
-      "range_lo": 116788,
-      "range_hi": 190497,
+      "n_listings": 9,
+      "range_lo": 126330,
+      "range_hi": 130916,
       "change": {
-        "d7": 0.7,
-        "d30": 0.5,
-        "d90": 6.7,
-        "all": -19.7
+        "d7": 0.5,
+        "d30": 0.2,
+        "d90": 6.4,
+        "all": -19.8
       },
       "points": 137,
       "series": [
@@ -13481,10 +13482,10 @@
         },
         {
           "date": "2026-12-04",
-          "price": 129898,
-          "n": 26,
-          "lo": 116788,
-          "hi": 190497,
+          "price": 129067,
+          "n": 9,
+          "lo": 126330,
+          "hi": 130916,
           "src": "ci"
         }
       ],
@@ -14449,7 +14450,7 @@
         "hi": 300,
         "min_n": 1
       },
-      "value": 153176,
+      "value": 153073,
       "value_note": "65% sold (180d) + 35% asking (7-reading median)",
       "comps": [
         {
@@ -14755,9 +14756,13 @@
         {
           "date": "2026-12-01",
           "value": 153176
+        },
+        {
+          "date": "2026-12-04",
+          "value": 153073
         }
       ],
-      "ask_smooth": 129359,
+      "ask_smooth": 129067,
       "ask_smooth_n": 7,
       "smooth": {
         "k": 7,
@@ -14775,15 +14780,15 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2026-07-21",
-      "latest": 124448,
+      "latest": 127138,
       "first": 125445,
-      "n_listings": 32,
-      "range_lo": 112995,
-      "range_hi": 131794,
+      "n_listings": 18,
+      "range_lo": 126053,
+      "range_hi": 150167,
       "change": {
-        "d7": 1.5,
-        "d30": -0.4,
-        "d90": 0.2,
+        "d7": 1.6,
+        "d30": -0.3,
+        "d90": 0.3,
         "all": -0.4
       },
       "points": 133,
@@ -15846,10 +15851,10 @@
         },
         {
           "date": "2026-12-04",
-          "price": 124448,
-          "n": 32,
-          "lo": 112995,
-          "hi": 131794,
+          "price": 127138,
+          "n": 18,
+          "lo": 126053,
+          "hi": 150167,
           "src": "ci"
         }
       ],
@@ -15860,7 +15865,7 @@
         "hi": 160,
         "min_n": 3
       },
-      "value": 124888,
+      "value": 124966,
       "value_note": "asking median (7-reading median) (no recent sold data)",
       "make": "Porsche",
       "value_log": [
@@ -16151,9 +16156,13 @@
         {
           "date": "2026-12-03",
           "value": 124888
+        },
+        {
+          "date": "2026-12-04",
+          "value": 124966
         }
       ],
-      "ask_smooth": 124888,
+      "ask_smooth": 124966,
       "ask_smooth_n": 7,
       "smooth": {
         "k": 7,
@@ -17180,11 +17189,11 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2026-07-21",
-      "latest": 86995,
+      "latest": 84899,
       "first": 90683,
-      "n_listings": 32,
-      "range_lo": 79256,
-      "range_hi": 129995,
+      "n_listings": 24,
+      "range_lo": 77999,
+      "range_hi": 90375,
       "change": {
         "d7": -1.7,
         "d30": -1.9,
@@ -18243,10 +18252,10 @@
         },
         {
           "date": "2026-12-04",
-          "price": 86995,
-          "n": 32,
-          "lo": 79256,
-          "hi": 129995,
+          "price": 84899,
+          "n": 24,
+          "lo": 77999,
+          "hi": 90375,
           "src": "ci"
         }
       ],
@@ -23134,5 +23143,5 @@
       }
     ]
   },
-  "cvt_sync": "Ferrari 458 Italia: 7pts, $258,700 | Ferrari F12 Berlinetta: 7pts, $417,600 | Ferrari 812 Superfast: 7pts, $497,300 | Ferrari 812 GTS: 7pts, $784,400 | Acura NSX (NA2 manual): 10pts, $127,700 | Ferrari 360 (gated manual): 9pts, $230,300 | Audi R8 gen1 V10 (gated): 8pts, $152,700 | Alfa Romeo GTV 1750/2000: 12pts, $46,700 | Porsche Singer 911: 3pts, $1,126,800 | Ferrari 328 GTS/GTB: 11pts, $127,100 | Ferrari Dino 246 GT/GTS: 8pts, $446,000 | Lotus Evora GT (2020-21): 5pts, $89,900 | Lotus Emira V6 (2024-25): 3pts, $87,100 | Ferrari 550 Maranello: 9pts, $232,800 | Ferrari F355 Berlinetta (gated manual): 8pts, $228,900 | Ferrari F355 GTS (gated manual): 6pts, $240,300 | Porsche Carrera GT: 2pts, $1,801,800 | Ford GT (2005-2006): 9pts, $705,000 | Dodge Viper GTS/GT (Gen 5): 8pts, $182,100 | Lamborghini Murcielago Roadster 6.2 (e-gear): 3pts, $469,400 | Lamborghini Murcielago LP640 Roadster (e-gear): 3pts, $487,800 | Lamborghini Murcielago 6.2 Coupe (6-speed): 6pts, $495,000 | Lamborghini Murcielago 6.2 Coupe (e-gear): 3pts, $317,700 | Lamborghini Murcielago LP640 Coupe (e-gear): 3pts, $566,600 | Ferrari 458 Spider: 6pts, $298,100 | Chevrolet Corvette C8 Z06 (no Z07/wing): 4pts, $84,700"
+  "cvt_sync": "Ferrari 458 Italia: 7pts, $258,700 | Ferrari F12 Berlinetta: 7pts, $417,600 | Ferrari 812 Superfast: 7pts, $497,300 | Ferrari 812 GTS: 7pts, $784,400 | Acura NSX (NA2 manual): 10pts, $127,700 | Ferrari 360 (gated manual): 9pts, $230,300 | Audi R8 gen1 V10 (gated): 8pts, $152,700 | Alfa Romeo GTV 1750/2000: 12pts, $46,700 | Porsche Singer 911: 3pts, $1,126,800 | Ferrari 328 GTS/GTB: 11pts, $127,100 | Ferrari Dino 246 GT/GTS: 8pts, $446,000 | Lotus Evora GT (2020-21): 5pts, $89,900 | Lotus Emira V6 (2024-25): 3pts, $87,100 | Ferrari 550 Maranello: 9pts, $232,800 | Ferrari F355 Berlinetta (gated manual): 8pts, $228,800 | Ferrari F355 GTS (gated manual): 6pts, $240,300 | Porsche Carrera GT: 2pts, $1,801,800 | Ford GT (2005-2006): 9pts, $713,300 | Dodge Viper GTS/GT (Gen 5): 8pts, $182,100 | Lamborghini Murcielago Roadster 6.2 (e-gear): 3pts, $469,400 | Lamborghini Murcielago LP640 Roadster (e-gear): 3pts, $487,800 | Lamborghini Murcielago 6.2 Coupe (6-speed): 6pts, $495,000 | Lamborghini Murcielago 6.2 Coupe (e-gear): 3pts, $317,700 | Lamborghini Murcielago LP640 Coupe (e-gear): 3pts, $566,600 | Ferrari 458 Spider: 6pts, $298,100 | Chevrolet Corvette C8 Z06 (no Z07/wing): 4pts, $84,600"
 }
