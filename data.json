@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04T02:01:05Z",
+  "updated": "2026-12-04T19:06:34Z",
   "generated_by": "publish_trackers.py",
   "summary": {
-    "portfolio_value": 12550588,
+    "portfolio_value": 12548519,
     "n_assets": 36,
     "n_cars": 34,
     "n_watches": 2
@@ -18,20 +18,20 @@
       "source": "Chrono24",
       "note": "Steel/white-gold GMT with a meteorite dial \u2014 bluespeak 'BLRO' bezel.",
       "currency": "USD",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "start": "2024-11-04",
-      "latest": 62000,
+      "latest": 61499,
       "first": 47993,
-      "n_listings": 37,
-      "range_lo": 62000,
-      "range_hi": 85800,
+      "n_listings": 21,
+      "range_lo": 61499,
+      "range_hi": 80000,
       "change": {
-        "d7": 0.3,
-        "d30": 0.7,
-        "d90": 1.2,
-        "all": 29.2
+        "d7": -0.8,
+        "d30": -0.1,
+        "d90": 0.3,
+        "all": 28.1
       },
-      "points": 269,
+      "points": 270,
       "series": [
         {
           "date": "2024-11-04",
@@ -1936,6 +1936,13 @@
           "lo": 62000,
           "hi": 85800,
           "src": "ci"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 61499,
+          "n": 21,
+          "lo": 61499,
+          "hi": 80000
         }
       ],
       "ci": {
@@ -1945,7 +1952,7 @@
         "hi": 200,
         "min_n": 5
       },
-      "value": 62000,
+      "value": 61499,
       "value_note": "asking median (no recent sold data)",
       "value_log": [
         {
@@ -1987,6 +1994,10 @@
         {
           "date": "2026-11-27",
           "value": 62000
+        },
+        {
+          "date": "2026-12-04",
+          "value": 61499
         }
       ]
     },
@@ -2000,20 +2011,20 @@
       "source": "Chrono24",
       "note": "White-gold annual-calendar travel-time, fluted-style dial.",
       "currency": "USD",
-      "updated": "2026-11-30",
+      "updated": "2026-12-04",
       "start": "2024-11-04",
-      "latest": 65721,
+      "latest": 64113,
       "first": 67500,
       "n_listings": 33,
-      "range_lo": 65721,
-      "range_hi": 77850,
+      "range_lo": 64113,
+      "range_hi": 76944,
       "change": {
-        "d7": 0.1,
-        "d30": -2.1,
-        "d90": -0.1,
-        "all": -2.6
+        "d7": -2.5,
+        "d30": -4.1,
+        "d90": 3.9,
+        "all": -5.0
       },
-      "points": 277,
+      "points": 278,
       "series": [
         {
           "date": "2024-11-04",
@@ -3975,6 +3986,13 @@
           "n": 33,
           "lo": 65721,
           "hi": 77850
+        },
+        {
+          "date": "2026-12-04",
+          "price": 64113,
+          "n": 33,
+          "lo": 64113,
+          "hi": 76944
         }
       ],
       "ci": {
@@ -3984,7 +4002,7 @@
         "hi": 200,
         "min_n": 5
       },
-      "value": 65721,
+      "value": 64113,
       "value_note": "asking median (no recent sold data)",
       "value_log": [
         {
@@ -4130,6 +4148,10 @@
         {
           "date": "2026-11-30",
           "value": 65721
+        },
+        {
+          "date": "2026-12-04",
+          "value": 64113
         }
       ]
     },
@@ -4143,20 +4165,20 @@
       "source": "Cars.com",
       "note": "Current NA V12 GT (2024\u2013 ).",
       "currency": "USD",
-      "updated": "2026-11-30",
+      "updated": "2026-12-04",
       "start": "2026-05-29",
-      "latest": 616198,
+      "latest": 599985,
       "first": 638575,
-      "n_listings": 20,
-      "range_lo": 616198,
+      "n_listings": 22,
+      "range_lo": 599985,
       "range_hi": 900975,
       "change": {
-        "d7": -1.4,
-        "d30": -2.2,
-        "d90": -1.3,
-        "all": -3.5
+        "d7": -2.6,
+        "d30": -4.8,
+        "d90": -3.9,
+        "all": -6.0
       },
-      "points": 46,
+      "points": 47,
       "series": [
         {
           "date": "2026-05-29",
@@ -4478,6 +4500,13 @@
           "price": 616198,
           "n": 20,
           "lo": 616198,
+          "hi": 900975
+        },
+        {
+          "date": "2026-12-04",
+          "price": 599985,
+          "n": 22,
+          "lo": 599985,
           "hi": 900975
         }
       ],
@@ -5431,7 +5460,7 @@
           "days": 365
         }
       ],
-      "value": 576099,
+      "value": 567992,
       "value_note": "50% sold (365d) + 50% asking",
       "comps": [
         {
@@ -5481,6 +5510,10 @@
         {
           "date": "2026-11-27",
           "value": 576099
+        },
+        {
+          "date": "2026-12-04",
+          "value": 567992
         }
       ]
     },
@@ -5494,20 +5527,20 @@
       "source": "BaT + AutoTrader + AutoTempest",
       "note": "Nationwide asking median for the 2010\u20132012 997.2 Turbo S.",
       "currency": "USD",
-      "updated": "2026-11-30",
+      "updated": "2026-12-04",
       "start": "2025-09-28",
-      "latest": 159991,
+      "latest": 160038,
       "first": 134995,
-      "n_listings": 8,
-      "range_lo": 149898,
-      "range_hi": 199995,
+      "n_listings": 10,
+      "range_lo": 149998,
+      "range_hi": 169995,
       "change": {
-        "d7": -1.0,
+        "d7": -0.9,
         "d30": 5.3,
-        "d90": 3.9,
-        "all": 18.5
+        "d90": 10.3,
+        "all": 18.6
       },
-      "points": 137,
+      "points": 138,
       "series": [
         {
           "date": "2025-09-28",
@@ -6467,9 +6500,16 @@
           "n": 8,
           "lo": 149898,
           "hi": 199995
+        },
+        {
+          "date": "2026-12-04",
+          "price": 160038,
+          "n": 10,
+          "lo": 149998,
+          "hi": 169995
         }
       ],
-      "value": 159991,
+      "value": 160038,
       "value_note": "asking median (no recent sold data)",
       "value_log": [
         {
@@ -6595,6 +6635,10 @@
         {
           "date": "2026-11-30",
           "value": 159991
+        },
+        {
+          "date": "2026-12-04",
+          "value": 160038
         }
       ]
     },
@@ -6610,11 +6654,11 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2026-01-04",
-      "latest": 248584,
+      "latest": 275568,
       "first": 298400,
-      "n_listings": 32,
-      "range_lo": 235788,
-      "range_hi": 254990,
+      "n_listings": 8,
+      "range_lo": 267499,
+      "range_hi": 288121,
       "change": {
         "d7": -0.3,
         "d30": 3.7,
@@ -8453,11 +8497,10 @@
         },
         {
           "date": "2026-12-04",
-          "price": 248584,
-          "n": 32,
-          "lo": 235788,
-          "hi": 254990,
-          "src": "ci"
+          "price": 275568,
+          "n": 8,
+          "lo": 267499,
+          "hi": 288121
         }
       ],
       "ci": {
@@ -20923,16 +20966,16 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2018-12-31",
-      "latest": 228900,
+      "latest": 228800,
       "first": 67500,
       "n_listings": 56,
       "range_lo": 64000,
       "range_hi": 245400,
       "change": {
-        "d7": 0.0,
-        "d30": -6.7,
+        "d7": -0.0,
+        "d30": -6.8,
         "d90": null,
-        "all": 239.1
+        "all": 239.0
       },
       "points": 8,
       "series": [
@@ -20987,16 +21030,16 @@
         },
         {
           "date": "2026-12-04",
-          "price": 228900,
-          "n": 5,
+          "price": 228800,
+          "n": 4,
           "lo": 213000,
           "hi": 245400
         }
       ],
       "series_label": "BaT sold median",
       "n_label": "sold comps",
-      "value": 228900,
-      "value_note": "Median of the latest 5 BaT sales (2025-12-03 to 2026-10-23)",
+      "value": 228800,
+      "value_note": "Median of the latest 4 BaT sales (2026-01-23 to 2026-10-23)",
       "cadence": "annual",
       "mirrored_from": "car-value-tracker",
       "production": {
@@ -21021,6 +21064,10 @@
         {
           "date": "2026-11-16",
           "value": 228900
+        },
+        {
+          "date": "2026-12-04",
+          "value": 228800
         }
       ]
     },
@@ -21215,16 +21262,16 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2018-12-31",
-      "latest": 705000,
+      "latest": 713300,
       "first": 256000,
-      "n_listings": 261,
+      "n_listings": 262,
       "range_lo": 235000,
-      "range_hi": 725000,
+      "range_hi": 735000,
       "change": {
-        "d7": -0.4,
-        "d30": 1.3,
+        "d7": 0.8,
+        "d30": 2.5,
         "d90": null,
-        "all": 175.4
+        "all": 178.6
       },
       "points": 9,
       "series": [
@@ -21286,16 +21333,16 @@
         },
         {
           "date": "2026-12-04",
-          "price": 705000,
-          "n": 42,
+          "price": 713300,
+          "n": 43,
           "lo": 508000,
-          "hi": 725000
+          "hi": 735000
         }
       ],
       "series_label": "BaT sold median",
       "n_label": "sold comps",
-      "value": 705000,
-      "value_note": "Median of the latest 42 BaT sales (2025-12-04 to 2026-11-28)",
+      "value": 713300,
+      "value_note": "Median of the latest 43 BaT sales (2025-12-04 to 2026-12-03)",
       "cadence": "annual",
       "mirrored_from": "car-value-tracker",
       "production": {
@@ -21353,6 +21400,10 @@
         {
           "date": "2026-12-03",
           "value": 705000
+        },
+        {
+          "date": "2026-12-04",
+          "value": 713300
         }
       ]
     },
@@ -22023,16 +22074,16 @@
       "currency": "USD",
       "updated": "2026-12-04",
       "start": "2023-12-31",
-      "latest": 84700,
+      "latest": 84600,
       "first": 143900,
       "n_listings": 113,
       "range_lo": 80400,
       "range_hi": 154200,
       "change": {
-        "d7": -1.2,
+        "d7": -1.3,
         "d30": null,
         "d90": null,
-        "all": -41.1
+        "all": -41.2
       },
       "points": 4,
       "series": [
@@ -22059,7 +22110,7 @@
         },
         {
           "date": "2026-12-04",
-          "price": 84700,
+          "price": 84600,
           "n": 5,
           "lo": 80400,
           "hi": 92700
@@ -22067,7 +22118,7 @@
       ],
       "series_label": "BaT sold median",
       "n_label": "sold comps",
-      "value": 84700,
+      "value": 84600,
       "value_note": "Median of the latest 5 BaT sales (2026-09-06 to 2026-11-29) - mileage-adjusted / blended upstream, see car-value-tracker",
       "cadence": "annual",
       "mirrored_from": "car-value-tracker",
@@ -22091,10 +22142,6 @@
         {
           "date": "2026-11-30",
           "value": 84600
-        },
-        {
-          "date": "2026-12-04",
-          "value": 84700
         }
       ]
     }
@@ -22106,17 +22153,17 @@
     "currency": "USD",
     "note": "Mirrors the live 997.2 Turbo S market median (BaT + AutoTrader + AutoTempest).",
     "basis": "market asking median",
-    "updated": "2026-11-30",
+    "updated": "2026-12-04",
     "start": "2025-09-28",
-    "latest_fmv": 159991,
+    "latest_fmv": 160038,
     "first_fmv": 134995,
     "mileage": 40000,
-    "listings_n": 8,
+    "listings_n": 10,
     "change": {
-      "d7": -1.0,
+      "d7": -0.9,
       "d30": 5.3,
-      "d90": 3.9,
-      "all": 18.5
+      "d90": 10.3,
+      "all": 18.6
     },
     "series": [
       {
@@ -23077,6 +23124,13 @@
         "p25": 149898,
         "p75": 199995,
         "n": 8
+      },
+      {
+        "date": "2026-12-04",
+        "fmv": 160038,
+        "p25": 149998,
+        "p75": 169995,
+        "n": 10
       }
     ]
   },
