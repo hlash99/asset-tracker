@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T09:52:42Z",
+  "updated": "2026-12-07T23:28:43Z",
   "generated_by": "publish_trackers.py",
   "summary": {
-    "portfolio_value": 13438329,
+    "portfolio_value": 13440436,
     "n_assets": 37,
     "n_cars": 35,
     "n_watches": 2
@@ -18,7 +18,7 @@
       "source": "Chrono24",
       "note": "Steel/white-gold GMT with a meteorite dial \u2014 bluespeak 'BLRO' bezel.",
       "currency": "USD",
-      "updated": "2026-12-05",
+      "updated": "2026-12-07",
       "start": "2024-11-04",
       "latest": 61499,
       "first": 47993,
@@ -27,11 +27,11 @@
       "range_hi": 85800,
       "change": {
         "d7": -0.8,
-        "d30": 1.5,
+        "d30": -0.1,
         "d90": 0.3,
         "all": 28.1
       },
-      "points": 271,
+      "points": 272,
       "series": [
         {
           "date": "2024-11-04",
@@ -1950,6 +1950,13 @@
           "n": 22,
           "lo": 61499,
           "hi": 85800
+        },
+        {
+          "date": "2026-12-07",
+          "price": 61499,
+          "n": 22,
+          "lo": 61499,
+          "hi": 85800
         }
       ],
       "ci": {
@@ -2018,20 +2025,20 @@
       "source": "Chrono24",
       "note": "White-gold annual-calendar travel-time, fluted-style dial.",
       "currency": "USD",
-      "updated": "2026-12-05",
+      "updated": "2026-12-07",
       "start": "2024-11-04",
-      "latest": 64113,
+      "latest": 64112,
       "first": 67500,
       "n_listings": 33,
-      "range_lo": 64113,
-      "range_hi": 76944,
+      "range_lo": 64112,
+      "range_hi": 77400,
       "change": {
-        "d7": -2.5,
-        "d30": -4.7,
-        "d90": 3.9,
+        "d7": -2.4,
+        "d30": -4.8,
+        "d90": -2.6,
         "all": -5.0
       },
-      "points": 279,
+      "points": 280,
       "series": [
         {
           "date": "2024-11-04",
@@ -4007,6 +4014,13 @@
           "n": 33,
           "lo": 64113,
           "hi": 76944
+        },
+        {
+          "date": "2026-12-07",
+          "price": 64112,
+          "n": 33,
+          "lo": 64112,
+          "hi": 77400
         }
       ],
       "ci": {
@@ -4016,7 +4030,7 @@
         "hi": 200,
         "min_n": 5
       },
-      "value": 64113,
+      "value": 64112,
       "value_note": "asking median (no recent sold data)",
       "value_log": [
         {
@@ -4166,6 +4180,10 @@
         {
           "date": "2026-12-04",
           "value": 64113
+        },
+        {
+          "date": "2026-12-07",
+          "value": 64112
         }
       ]
     },
@@ -4179,20 +4197,20 @@
       "source": "Cars.com",
       "note": "Current NA V12 GT (2024\u2013 ).",
       "currency": "USD",
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "start": "2026-05-29",
       "latest": 599985,
       "first": 638575,
-      "n_listings": 22,
+      "n_listings": 23,
       "range_lo": 599985,
       "range_hi": 900975,
       "change": {
         "d7": -2.6,
-        "d30": -4.8,
+        "d30": -4.0,
         "d90": -3.9,
         "all": -6.0
       },
-      "points": 47,
+      "points": 48,
       "series": [
         {
           "date": "2026-05-29",
@@ -4520,6 +4538,13 @@
           "date": "2026-12-04",
           "price": 599985,
           "n": 22,
+          "lo": 599985,
+          "hi": 900975
+        },
+        {
+          "date": "2026-12-07",
+          "price": 599985,
+          "n": 23,
           "lo": 599985,
           "hi": 900975
         }
@@ -5559,7 +5584,7 @@
       "source": "Cars.com",
       "note": "Retractable-hardtop 12Cilindri.",
       "currency": "USD",
-      "updated": "2026-12-05",
+      "updated": "2026-12-07",
       "start": "2026-12-05",
       "latest": 889985,
       "first": 889985,
@@ -5572,10 +5597,17 @@
         "d90": null,
         "all": 0.0
       },
-      "points": 1,
+      "points": 2,
       "series": [
         {
           "date": "2026-12-05",
+          "price": 889985,
+          "n": 5,
+          "lo": 748699,
+          "hi": 899995
+        },
+        {
+          "date": "2026-12-07",
           "price": 889985,
           "n": 5,
           "lo": 748699,
@@ -5601,20 +5633,20 @@
       "source": "BaT + AutoTrader + AutoTempest",
       "note": "Nationwide asking median for the 2010\u20132012 997.2 Turbo S.",
       "currency": "USD",
-      "updated": "2026-12-05",
+      "updated": "2026-12-07",
       "start": "2025-09-28",
-      "latest": 160082,
+      "latest": 160890,
       "first": 134995,
       "n_listings": 7,
-      "range_lo": 150198,
+      "range_lo": 154987,
       "range_hi": 199995,
       "change": {
-        "d7": -0.9,
-        "d30": 4.0,
-        "d90": 10.3,
-        "all": 18.6
+        "d7": 0.6,
+        "d30": 4.5,
+        "d90": 10.9,
+        "all": 19.2
       },
-      "points": 139,
+      "points": 140,
       "series": [
         {
           "date": "2025-09-28",
@@ -6588,9 +6620,16 @@
           "n": 7,
           "lo": 150198,
           "hi": 199995
+        },
+        {
+          "date": "2026-12-07",
+          "price": 160890,
+          "n": 7,
+          "lo": 154987,
+          "hi": 199995
         }
       ],
-      "value": 160082,
+      "value": 160890,
       "value_note": "asking median (no recent sold data)",
       "value_log": [
         {
@@ -6724,6 +6763,10 @@
         {
           "date": "2026-12-06",
           "value": 160082
+        },
+        {
+          "date": "2026-12-07",
+          "value": 160890
         }
       ]
     },
@@ -6739,11 +6782,11 @@
       "currency": "USD",
       "updated": "2026-12-07",
       "start": "2026-01-04",
-      "latest": 251000,
+      "latest": 275242,
       "first": 298400,
-      "n_listings": 49,
-      "range_lo": 231219,
-      "range_hi": 276777,
+      "n_listings": 7,
+      "range_lo": 274180,
+      "range_hi": 279861,
       "change": {
         "d7": -1.5,
         "d30": 3.7,
@@ -8604,11 +8647,10 @@
         },
         {
           "date": "2026-12-07",
-          "price": 251000,
-          "n": 49,
-          "lo": 231219,
-          "hi": 276777,
-          "src": "ci"
+          "price": 275242,
+          "n": 7,
+          "lo": 274180,
+          "hi": 279861
         }
       ],
       "ci": {
@@ -22069,16 +22111,16 @@
       "currency": "USD",
       "updated": "2026-12-07",
       "start": "2021-12-31",
-      "latest": 495000,
+      "latest": 496300,
       "first": 372000,
       "n_listings": 24,
       "range_lo": 227000,
       "range_hi": 575000,
       "change": {
-        "d7": 0.0,
-        "d30": -13.9,
+        "d7": 0.3,
+        "d30": -13.7,
         "d90": null,
-        "all": 33.1
+        "all": 33.4
       },
       "points": 6,
       "series": [
@@ -22119,7 +22161,7 @@
         },
         {
           "date": "2026-12-07",
-          "price": 495000,
+          "price": 496300,
           "n": 6,
           "lo": 420000,
           "hi": 575000
@@ -22127,7 +22169,7 @@
       ],
       "series_label": "BaT sold median",
       "n_label": "sold comps",
-      "value": 495000,
+      "value": 496300,
       "value_note": "Median of the latest 6 BaT sales (2025-09-22 to 2026-06-18)",
       "cadence": "annual",
       "mirrored_from": "car-value-tracker",
@@ -22148,6 +22190,10 @@
         {
           "date": "2026-11-10",
           "value": 495000
+        },
+        {
+          "date": "2026-12-07",
+          "value": 496300
         }
       ]
     },
@@ -22519,17 +22565,17 @@
     "currency": "USD",
     "note": "Mirrors the live 997.2 Turbo S market median (BaT + AutoTrader + AutoTempest).",
     "basis": "market asking median",
-    "updated": "2026-12-05",
+    "updated": "2026-12-07",
     "start": "2025-09-28",
-    "latest_fmv": 160082,
+    "latest_fmv": 160890,
     "first_fmv": 134995,
     "mileage": 40000,
     "listings_n": 7,
     "change": {
-      "d7": -0.9,
-      "d30": 4.0,
-      "d90": 10.3,
-      "all": 18.6
+      "d7": 0.6,
+      "d30": 4.5,
+      "d90": 10.9,
+      "all": 19.2
     },
     "series": [
       {
@@ -23502,6 +23548,13 @@
         "date": "2026-12-05",
         "fmv": 160082,
         "p25": 150198,
+        "p75": 199995,
+        "n": 7
+      },
+      {
+        "date": "2026-12-07",
+        "fmv": 160890,
+        "p25": 154987,
         "p75": 199995,
         "n": 7
       }
