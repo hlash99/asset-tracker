@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T05:13:00Z",
+  "updated": "2026-12-13T14:28:47Z",
   "generated_by": "publish_trackers.py",
   "summary": {
-    "portfolio_value": 13401747,
+    "portfolio_value": 13401647,
     "n_assets": 37,
     "n_cars": 35,
     "n_watches": 2
@@ -6870,11 +6870,11 @@
       "currency": "USD",
       "updated": "2026-12-13",
       "start": "2026-01-04",
-      "latest": 258440,
+      "latest": 254269,
       "first": 298400,
-      "n_listings": 42,
-      "range_lo": 241049,
-      "range_hi": 282590,
+      "n_listings": 28,
+      "range_lo": 246023,
+      "range_hi": 262015,
       "change": {
         "d7": -6.9,
         "d30": -10.3,
@@ -8781,10 +8781,10 @@
         },
         {
           "date": "2026-12-13",
-          "price": 258440,
-          "n": 42,
-          "lo": 241049,
-          "hi": 282590,
+          "price": 254269,
+          "n": 28,
+          "lo": 246023,
+          "hi": 262015,
           "src": "ci"
         }
       ],
@@ -10501,11 +10501,11 @@
       "currency": "USD",
       "updated": "2026-12-13",
       "start": "2026-07-04",
-      "latest": 189810,
+      "latest": 187554,
       "first": 339995,
-      "n_listings": 5,
-      "range_lo": 185220,
-      "range_hi": 199990,
+      "n_listings": 2,
+      "range_lo": 187554,
+      "range_hi": 187554,
       "change": {
         "d7": 3.1,
         "d30": -21.7,
@@ -11500,10 +11500,10 @@
         },
         {
           "date": "2026-12-13",
-          "price": 189810,
-          "n": 5,
-          "lo": 185220,
-          "hi": 199990,
+          "price": 187554,
+          "n": 2,
+          "lo": 187554,
+          "hi": 187554,
           "src": "ci"
         }
       ],
@@ -12873,11 +12873,11 @@
       "currency": "USD",
       "updated": "2026-12-13",
       "start": "2026-07-04",
-      "latest": 119810,
+      "latest": 119870,
       "first": 161007,
-      "n_listings": 25,
-      "range_lo": 96985,
-      "range_hi": 131125,
+      "n_listings": 13,
+      "range_lo": 69489,
+      "range_hi": 133209,
       "change": {
         "d7": 0.8,
         "d30": -0.7,
@@ -14046,10 +14046,10 @@
         },
         {
           "date": "2026-12-13",
-          "price": 119810,
-          "n": 25,
-          "lo": 96985,
-          "hi": 131125,
+          "price": 119870,
+          "n": 13,
+          "lo": 69489,
+          "hi": 133209,
           "src": "ci"
         }
       ],
@@ -15420,15 +15420,15 @@
       "currency": "USD",
       "updated": "2026-12-13",
       "start": "2026-07-21",
-      "latest": 140169,
+      "latest": 114357,
       "first": 125445,
-      "n_listings": 18,
-      "range_lo": 126343,
-      "range_hi": 149988,
+      "n_listings": 28,
+      "range_lo": 96391,
+      "range_hi": 125064,
       "change": {
-        "d7": 0.0,
+        "d7": -0.1,
         "d30": -3.8,
-        "d90": -5.1,
+        "d90": -5.2,
         "all": -0.4
       },
       "points": 142,
@@ -16563,10 +16563,10 @@
         },
         {
           "date": "2026-12-13",
-          "price": 140169,
-          "n": 18,
-          "lo": 126343,
-          "hi": 149988,
+          "price": 114357,
+          "n": 28,
+          "lo": 96391,
+          "hi": 125064,
           "src": "ci"
         }
       ],
@@ -16577,7 +16577,7 @@
         "hi": 160,
         "min_n": 3
       },
-      "value": 125000,
+      "value": 124900,
       "value_note": "asking median (7-reading median) (no recent sold data)",
       "make": "Porsche",
       "value_log": [
@@ -16896,13 +16896,9 @@
         {
           "date": "2026-12-12",
           "value": 124900
-        },
-        {
-          "date": "2026-12-13",
-          "value": 125000
         }
       ],
-      "ask_smooth": 125000,
+      "ask_smooth": 124900,
       "ask_smooth_n": 7,
       "smooth": {
         "k": 7,
@@ -17993,11 +17989,11 @@
       "currency": "USD",
       "updated": "2026-12-13",
       "start": "2026-07-21",
-      "latest": 125810,
+      "latest": 129245,
       "first": 90683,
-      "n_listings": 25,
-      "range_lo": 81360,
-      "range_hi": 126369,
+      "n_listings": 26,
+      "range_lo": 109856,
+      "range_hi": 153201,
       "change": {
         "d7": 0.7,
         "d30": 6.9,
@@ -19128,10 +19124,10 @@
         },
         {
           "date": "2026-12-13",
-          "price": 125810,
-          "n": 25,
-          "lo": 81360,
-          "hi": 126369,
+          "price": 129245,
+          "n": 26,
+          "lo": 109856,
+          "hi": 153201,
           "src": "ci"
         }
       ],
@@ -22361,7 +22357,7 @@
         {
           "date": "2026-12-13",
           "price": 704700,
-          "n": 42,
+          "n": 41,
           "lo": 530000,
           "hi": 725000
         }
@@ -22369,7 +22365,7 @@
       "series_label": "BaT sold median",
       "n_label": "sold comps",
       "value": 704700,
-      "value_note": "Median of the latest 42 BaT sales (2025-12-12 to 2026-12-10)",
+      "value_note": "Median of the latest 41 BaT sales (2025-12-19 to 2026-12-10)",
       "cadence": "annual",
       "mirrored_from": "car-value-tracker",
       "production": {
