@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T12:27:41Z",
+  "updated": "2026-12-16T21:43:11Z",
   "generated_by": "publish_trackers.py",
   "summary": {
-    "portfolio_value": 13941287,
+    "portfolio_value": 13942505,
     "n_assets": 39,
     "n_cars": 37,
     "n_watches": 2
@@ -6921,16 +6921,16 @@
       "currency": "USD",
       "updated": "2026-12-16",
       "start": "2026-01-04",
-      "latest": 258184,
+      "latest": 254998,
       "first": 298400,
-      "n_listings": 39,
+      "n_listings": 28,
       "range_lo": 245736,
       "range_hi": 262278,
       "change": {
-        "d7": -4.7,
-        "d30": -8.4,
-        "d90": -4.4,
-        "all": -13.5
+        "d7": -5.8,
+        "d30": -9.6,
+        "d90": -5.6,
+        "all": -14.5
       },
       "points": 260,
       "series": [
@@ -8855,8 +8855,8 @@
         },
         {
           "date": "2026-12-16",
-          "price": 258184,
-          "n": 39,
+          "price": 254998,
+          "n": 28,
           "lo": 245736,
           "hi": 262278,
           "src": "ci"
@@ -9891,7 +9891,7 @@
           "days": 90
         }
       ],
-      "value": 256921,
+      "value": 256124,
       "value_note": "75% sold (90d) + 25% asking (7-reading median)",
       "comps": [
         {
@@ -10226,10 +10226,10 @@
         },
         {
           "date": "2026-12-16",
-          "value": 256921
+          "value": 256124
         }
       ],
-      "ask_smooth": 258184,
+      "ask_smooth": 254998,
       "ask_smooth_n": 7,
       "smooth": {
         "k": 7,
@@ -13029,8 +13029,8 @@
       "start": "2026-07-04",
       "latest": 118756,
       "first": 161007,
-      "n_listings": 15,
-      "range_lo": 70822,
+      "n_listings": 16,
+      "range_lo": 70480,
       "range_hi": 131643,
       "change": {
         "d7": -4.0,
@@ -14225,8 +14225,8 @@
         {
           "date": "2026-12-16",
           "price": 118756,
-          "n": 15,
-          "lo": 70822,
+          "n": 16,
+          "lo": 70480,
           "hi": 131643,
           "src": "ci"
         }
@@ -15628,11 +15628,11 @@
       "currency": "USD",
       "updated": "2026-12-16",
       "start": "2026-07-21",
-      "latest": 139899,
+      "latest": 125848,
       "first": 125445,
-      "n_listings": 17,
-      "range_lo": 120499,
-      "range_hi": 150813,
+      "n_listings": 19,
+      "range_lo": 106280,
+      "range_hi": 141583,
       "change": {
         "d7": 0.1,
         "d30": -3.1,
@@ -16795,10 +16795,10 @@
         },
         {
           "date": "2026-12-16",
-          "price": 139899,
-          "n": 17,
-          "lo": 120499,
-          "hi": 150813,
+          "price": 125848,
+          "n": 19,
+          "lo": 106280,
+          "hi": 141583,
           "src": "ci"
         }
       ],
@@ -18247,16 +18247,16 @@
       "currency": "USD",
       "updated": "2026-12-16",
       "start": "2026-07-21",
-      "latest": 107586,
+      "latest": 115645,
       "first": 90683,
-      "n_listings": 17,
+      "n_listings": 19,
       "range_lo": 91420,
-      "range_hi": 131013,
+      "range_hi": 137705,
       "change": {
-        "d7": 18.7,
-        "d30": 25.8,
-        "d90": 8.4,
-        "all": 18.6
+        "d7": 27.6,
+        "d30": 35.3,
+        "d90": 16.5,
+        "all": 27.5
       },
       "points": 144,
       "series": [
@@ -19406,10 +19406,10 @@
         },
         {
           "date": "2026-12-16",
-          "price": 107586,
-          "n": 17,
+          "price": 115645,
+          "n": 19,
           "lo": 91420,
-          "hi": 131013,
+          "hi": 137705,
           "src": "ci"
         }
       ],
@@ -20358,7 +20358,7 @@
           "days": 90
         }
       ],
-      "value": 126646,
+      "value": 128661,
       "value_note": "75% sold (90d) + 25% asking (7-reading median)",
       "comps": [
         {
@@ -20835,10 +20835,10 @@
         },
         {
           "date": "2026-12-16",
-          "value": 126646
+          "value": 128661
         }
       ],
-      "ask_smooth": 107586,
+      "ask_smooth": 115645,
       "ask_smooth_n": 7,
       "smooth": {
         "k": 7,
