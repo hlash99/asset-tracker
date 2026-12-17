@@ -46,3 +46,8 @@ interactive page instead of a static PDF:
 
 `data.json` is the single source of truth; `index.html` (Chart.js, no build step)
 renders it. The local builder lives in `../publish_trackers.py`.
+
+## Encrypted data
+The data is committed only as `*.enc.json`; the page decrypts it after the hub password is entered.
+To work on it locally: `python3 scripts/vault.py open`, then `seal` before committing. The refresh job does
+the same with the `DASH_KEY` repo secret.

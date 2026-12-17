@@ -244,6 +244,7 @@
 </style>
 </head>
 <body>
+<script src="/gate.js"></script>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap">
   <div class="top">
@@ -342,8 +343,8 @@ function lineChart(ctx,datasets,{band=false,fmt=fmtK,height}={}){
   charts.push(c); return c;
 }
 
-fetch('data.json?_='+Date.now()).then(r=>r.json()).then(render)
-  .catch(e=>{$('#content').innerHTML='<p class="err">Could not load data.json — '+esc(e.message)+'</p>';});
+dash.json('data.enc.json').then(render)
+  .catch(e=>{$('#content').innerHTML='<p class="err">Could not load the data — '+esc(e.message)+'</p>';});
 
 /* Production line on a car card, scoped to the card's spec. Worldwide once
    every model year is 25+ years old (importable to the US under the 25-year

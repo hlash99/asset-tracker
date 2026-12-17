@@ -33,16 +33,24 @@ jobs:
           python -m pip install --upgrade pip
           pip install playwright
           python -m playwright install --with-deps chromium
+      - name: Unlock the encrypted data
+        env:
+          DASH_KEY: ${{ secrets.DASH_KEY }}
+        run: python3 scripts/vault.py open
       - name: Mirror car-value-tracker collector cars
-        run: python scripts/sync_cvt.py
+        run: python3 scripts/vault.py run -- python scripts/sync_cvt.py
       - name: Refresh data.json
-        run: python scripts/ci_refresh.py
+        run: python3 scripts/vault.py run -- python scripts/ci_refresh.py
+      - name: Lock it again
+        env:
+          DASH_KEY: ${{ secrets.DASH_KEY }}
+        run: python3 scripts/vault.py seal
       - name: Commit if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet -- data.json; then
-            git add data.json
+          if ! git diff --quiet -- data.enc.json; then
+            git add data.enc.json
             git commit -m "ci: auto-refresh asset prices $(date -u +%Y-%m-%dT%H:%MZ)"
             # main can move during the ~1 min run (a local publish, a code push);
             # replay this one data commit on top rather than failing the run.

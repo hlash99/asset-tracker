@@ -476,9 +476,12 @@ def main():
     # runner. The script itself never pushed (the workflow's commit step did), so
     # a local run only rewrote data.json on disk. --push closes that gap.
     if "--push" in sys.argv:
-        if subprocess.run(["git", "diff", "--quiet", "--", DATA], cwd=ROOT).returncode:
+        # the repo holds data.json only in encrypted form (scripts/vault.py)
+        enc = os.path.join(ROOT, "data.enc.json")
+        subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "vault.py"), "seal"], check=True)
+        if subprocess.run(["git", "diff", "--quiet", "--", enc], cwd=ROOT).returncode:
             msg = "data: local refresh " + datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-            for cmd in (["git", "add", DATA], ["git", "commit", "-m", msg], ["git", "push"]):
+            for cmd in (["git", "add", enc], ["git", "commit", "-m", msg], ["git", "push"]):
                 r = subprocess.run(cmd, cwd=ROOT)
                 if r.returncode:
                     print(f"push aborted at: {' '.join(cmd)}"); break
