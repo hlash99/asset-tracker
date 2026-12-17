@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#070f17">
 <title>Asset Tracker · hlash99</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="88">💎</text></svg>'>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Median market values for collector cars and watches, refreshed daily.">
 <style>
   /* always-dark navy family palette (same system as the dentist tracker), emerald accent */
   :root{--bg:#070f17;--surface:#111d2c;--surface2:#16273c;--line:rgba(255,255,255,.08);--ink:#eaf2fc;--muted:#8fa6bd;
@@ -235,6 +238,9 @@
     *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
     .js-reveal .reveal{opacity:1;transform:none}
   }
+  /* relative chart: the legend starts with the lines that are drawn */
+  .legend.short .li.more{display:none}
+  .legmore{border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--muted);border-radius:99px;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -365,7 +371,7 @@ function render(d){
   // KPIs
   const s=d.summary, updated=new Date(d.updated);
   $('#kpis').innerHTML=[
-    [fmtUSD(s.portfolio_value),'tracked value'],
+    [fmtUSD(s.portfolio_value),'one of each, summed'],
     [s.n_assets,'assets'],
     [s.n_cars+' · '+s.n_watches,'cars · watches'],
     [updated.toLocaleDateString(undefined,{month:'short',day:'numeric'}),'last refresh']
@@ -381,12 +387,28 @@ function render(d){
 
   DATA=d;
   paint();
+  loadMy997(d);
 }
 
 /* ── drill-down state: manufacturers → that make's models → one model's detail ───────
    Level 1 shows one card per marque (combined value + summed history). Clicking it
    swaps the view to that marque's models; clicking a model expands it in place into
    the same big chart + BaT comps table as before. ─────────────────────────────────*/
+/* My car's sold-based estimate: the car value tracker's own mileage model (the same formula as
+   its "Price one car" line), at my mileage. null until loaded or if it can't be read, and the
+   card then says it is showing an asking price. */
+let MY997=null;
+function loadMy997(d){
+  if(!d.personal)return;
+  fetch('https://hlash99.github.io/car-value-tracker/data.json').then(r=>r.ok?r.json():null).then(c=>{
+    const e=c&&c.cars&&c.cars['Porsche 997.2 Turbo S']&&c.cars['Porsche 997.2 Turbo S'].est;
+    if(!e||!c.valuation)return;
+    const off=c.valuation.offset||5000, k=1000*Math.pow((d.personal.mileage+off)/(e.miles+off),e.gamma);
+    if(!isFinite(k*e.value))return;
+    MY997={value:Math.round(e.value*k),lo:e.sale_lo*k,hi:e.sale_hi*k,n:e.n};
+    if(VIEW.level==='makes')paint();
+  }).catch(()=>{});
+}
 let DATA=null, VIEW={level:'makes',make:null};
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
 
@@ -540,6 +562,11 @@ function valAgo(a,days,anchor){
   let v=null; for(const e of l){if(e.date<=cut)v=e.value;else break;}
   return v;
 }
+// a headline resting on a handful of sales can jump 20-40% on one auction: say so next to it
+function fewSales(a){
+  const m=/latest (\d+) BaT sales/.exec(a.value_note||'');
+  return m&&+m[1]<5?` <span style="color:var(--muted);font-size:.85em" title="Headline rests on only ${m[1]} sales">· ${m[1]} sales</span>`:'';
+}
 function movesBlock(d){
   const withLog=d.assets.filter(a=>a.value_log&&a.value_log.length&&a.value!=null);
   if(!withLog.length)return '';
@@ -565,7 +592,7 @@ function movesBlock(d){
       (moved.length?`<table class="mv"><colgroup><col><col class="c2"><col class="c3"><col class="c3"></colgroup>
         <tr><th>Biggest moves</th><th>Value</th><th>7d</th><th>30d</th></tr>
         ${moved.slice(0,TOP).map(r=>`<tr data-make="${esc(r.a.make||'Other')}" title="${esc(r.a.value_note||'')}">
-          <td class="mvn ${(r.d30??r.d7??0)>=0?'bp':'bn'}" style="--w:${(mvMag(r)/mvMax*100).toFixed(1)}%"><span class="swatch" style="background:${r.a.color}"></span>${esc(r.a.short)}</td>
+          <td class="mvn ${(r.d30??r.d7??0)>=0?'bp':'bn'}" style="--w:${(mvMag(r)/mvMax*100).toFixed(1)}%"><span class="swatch" style="background:${r.a.color}"></span>${esc(r.a.short)}${fewSales(r.a)}</td>
           <td>${fmtM(r.a.value)}</td>${cell(r.d7)}${cell(r.d30)}</tr>`).join('')}</table>
         ${more>0?`<p class="mvsum" style="margin:8px 0 0">+ ${more} smaller move${more>1?'s':''} · the other ${rows.length-moved.length} unchanged</p>`
                 :`<p class="mvsum" style="margin:8px 0 0">${rows.length-moved.length} other assets unchanged</p>`}`
@@ -580,11 +607,12 @@ function paintMakes(d,makes,sec,chip){
     <div class="card hero" style="--ac:${d.personal.color}">
       <span class="accent" style="background:${d.personal.color}"></span>
       <div>
-        <div class="big">${fmtUSD(d.personal.latest_fmv)}</div>
-        <div class="lbl">estimated value · mirrors the 997.2 market median</div>
+        <div class="big">${fmtUSD(MY997?MY997.value:d.personal.latest_fmv)}</div>
+        <div class="lbl">${MY997?`estimated from ${MY997.n} recent sales, at my ${d.personal.mileage.toLocaleString()} mi<br>4 in 5 sell for ${fmtK(MY997.lo)}–${fmtK(MY997.hi)}`
+          :`median asking price, not a sale estimate · my car has ${d.personal.mileage.toLocaleString()} mi`}</div>
         <div class="row">
-          <div><div class="v ${chgClass(d.personal.change.all)}">${chgTxt(d.personal.change.all)}</div><div class="l">since ${d.personal.start.slice(0,7)}</div></div>
-          <div><div class="v">${d.personal.mileage.toLocaleString()} mi</div><div class="l">my mileage</div></div>
+          ${MY997?`<div><div class="v">${fmtK(d.personal.latest_fmv)}</div><div class="l">median asking (chart)</div></div>`:''}
+          <div><div class="v ${chgClass(d.personal.change.all)}">${chgTxt(d.personal.change.all)}</div><div class="l">asking, since ${d.personal.start.slice(0,7)}</div></div>
           <div><div class="v">${d.personal.listings_n}</div><div class="l">live listings</div></div>
         </div>
       </div>
@@ -622,7 +650,7 @@ function paintMakes(d,makes,sec,chip){
         <span class="drill" title="Open ${esc(m.name)}">▸ open</span></div>
     </div>`;
   }
-  html+=sec('makes','Portfolio by group — click a block to drill in',inner+'</div>');
+  html+=sec('makes','By make — click a block to drill in',inner+'</div>');
   return html;
 }
 
@@ -690,8 +718,12 @@ function drawPersonal(d){
 }
 
 function drawNormalized(d){
+  // start with my car and the five biggest 30-day movers; every line is one tap away
+  const normPick=new Set(d.assets.filter(a=>a.change&&a.change.d30!=null&&a.key!=='porsche_997_turbo_s')
+    .sort((a,b)=>Math.abs(b.change.d30)-Math.abs(a.change.d30)).slice(0,5).map(a=>a.key).concat('porsche_997_turbo_s'));
   const nds=d.assets.map(a=>({label:a.short,_key:a.key,
     data:smoothSer(a).map(p=>({x:toMs(p.date),y:+(p.price/a.first*100).toFixed(1)})),
+    hidden:!normPick.has(a.key),
     borderColor:a.color,borderWidth:2,pointRadius:0,tension:.2,fill:false}));
   const norm=new Chart($('#cv-norm'),{type:'line',data:{datasets:nds},options:{
     animation:false,parsing:false,interaction:{mode:'nearest',intersect:false},
@@ -706,7 +738,10 @@ function drawNormalized(d){
   }});
   charts.push(norm);
   $('#norm-legend').innerHTML=nds.map((ds,i)=>
-    `<span class="li on" data-i="${i}"><span class="dot" style="background:${ds.borderColor}"></span>${esc(ds.label)}</span>`).join('');
+    `<span class="li${ds.hidden?' more':' on'}" data-i="${i}"><span class="dot" style="background:${ds.borderColor}"></span>${esc(ds.label)}</span>`).join('')
+    +`<button type="button" class="legmore">+ ${nds.filter(x=>x.hidden).length} more</button>`;
+  const lg=$('#norm-legend'); lg.classList.add('short');
+  lg.querySelector('.legmore').onclick=e=>{lg.classList.remove('short');e.currentTarget.remove();};
   $('#norm-legend').querySelectorAll('.li').forEach(el=>el.onclick=()=>{
     const i=+el.dataset.i, vis=norm.isDatasetVisible(i);
     norm.setDatasetVisibility(i,!vis);el.classList.toggle('on',!vis);norm.update();
