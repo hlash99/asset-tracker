@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/duo.js"></script>
 <meta name="theme-color" content="#070f17">
 <title>Asset Tracker · hlash99</title>
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="88">💎</text></svg>'>
@@ -242,6 +243,10 @@
   /* relative chart: the legend starts with the lines that are drawn */
   .legend.short .li.more{display:none}
   .legmore{border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--muted);border-radius:99px;padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}
+  /* ---- foldables and small phones ---- */
+  .kpi .l{font-size:.69rem;letter-spacing:.05em}
+  @media (min-width:561px) and (max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (pointer:coarse){.clps{width:38px;height:38px;font-size:14px}.seg button{min-height:38px}}
 </style>
 </head>
 <body>
